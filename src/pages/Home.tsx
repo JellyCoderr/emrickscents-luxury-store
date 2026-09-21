@@ -4,6 +4,7 @@ import { PhilosophySection } from '../components/home/PhilosophySection';
 import { BrandsSection } from '../components/home/BrandsSection';
 import { BuildYourBoxBanner } from '../components/home/BuildYourBoxBanner';
 import { StoreLocatorTeaser } from '../components/home/StoreLocatorTeaser';
+import { JournalPreview } from '../components/home/JournalPreview';
 import { Footer } from '../components/layout/Footer';
 import { SEO, SITE_URL } from '../components/seo/SEO';
 import { STORE_INFO } from '../utils/constants';
@@ -46,6 +47,7 @@ export default function Home() {
       <PhilosophySection />
       <BrandsSection />
       <BuildYourBoxBanner />
+      <JournalPreview />
       <StoreLocatorTeaser />
       <Footer variant="full" />
     </>

@@ -46,6 +46,7 @@ export const NAV_LINKS = [
   { label: 'Home', path: '/' },
   { label: 'Shop', path: '/shop' },
   { label: 'Build Your Box', path: '/build-your-box' },
+  { label: 'Journal', path: '/journal' },
   { label: 'About', path: '/about' },
   { label: 'Store Locator', path: '/store-locator' },
   { label: 'Contact', path: '/contact' },
