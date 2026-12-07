@@ -11,6 +11,8 @@ export function PageWrapper({ children }: PageWrapperProps) {
   const location = useLocation();
 
   useEffect(() => {
+    window.scrollTo(0, 0);
+
     const el = pageRef.current;
     if (!el) return;
     gsap.fromTo(el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: 'power2.out' });
